@@ -1,0 +1,12 @@
+# R5X - Nedostatek personálu
+obdobi 7 po
+lekar Adam
+lekar Barbora
+lekar Cyril
+lekar David
+lekar Eva
+lekar Filip
+potreba vse obe 2
+jednadenne vsichni
+zakaz Adam,Barbora,Cyril pa  # konference
+zakaz David pa               # dovolená

@@ -1,0 +1,25 @@
+# O4V - Změny v průběhu plánovaného období
+obdobi 28 po
+lekar Adam
+lekar Barbora
+lekar Cyril
+lekar David
+lekar Eva
+lekar Filip
+lekar Gabriela
+lekar Hana
+lekar Ivan
+lekar Jana
+potreba vsedni den 3
+potreba vikend den 2
+potreba vse noc 2
+jednadenne vsichni
+zakaz Adam 8-14            # dovolená
+zakaz Barbora 1,8,15       # pondělí kromě posledního
+zakaz Cyril 1-14 noc
+pocet David vse obe 0 8
+nespolu Eva,Filip vsedni
+vkuse Gabriela 3
+pocettydne Hana den 1 7
+preferuje Ivan vse noc
+preferuje Jana vse den

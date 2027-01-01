@@ -1,0 +1,14 @@
+# Vlastní ukázka: pravidla, která se navzájem vylučují
+obdobi 7 po
+lekar Adam chirurgie
+lekar Barbora chirurgie
+lekar Cyril
+lekar David
+lekar Eva
+potreba vse obe 1
+jednadenne vsichni
+nenasleduje vsichni noc den
+atestace vikend obe chirurgie 1
+zakaz Barbora so            # svatba
+zakaz David po
+pocettydne Eva obe 0 3

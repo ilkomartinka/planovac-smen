@@ -1,0 +1,12 @@
+# Vlastní ukázka: nedostatek lidí kvůli týdennímu maximu
+obdobi 7 po
+lekar Adam
+lekar Barbora
+lekar Cyril
+lekar David
+lekar Eva
+lekar Filip
+potreba vse obe 2
+jednadenne vsichni
+pocettydne vsichni obe 0 4
+zakaz Eva vikend

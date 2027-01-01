@@ -1,0 +1,19 @@
+# VU3 - Kvalifikace a vztahy mezi lékaři
+obdobi 7 po
+lekar Adam chirurgie
+lekar Barbora chirurgie
+lekar Cyril chirurgie
+lekar David
+lekar Eva
+lekar Filip
+lekar Gabriela chirurgie,intenzivni
+lekar Hana anesteziologie
+potreba vse obe 2
+atestace vse obe chirurgie 1
+jednadenne vsichni
+jens David Adam,Gabriela
+nespolu Barbora,Cyril
+zakaz Eva ut,ct
+zakaz Filip vikend
+nenasleduje Gabriela noc noc
+zakaz Hana vse noc

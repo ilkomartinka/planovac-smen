@@ -1,0 +1,20 @@
+Každý řádek je jedno pravidlo. Text za # je poznámka.
+Nové zadání: nahoře přepiš název, napiš pravidla a klikni na Start.
+
+KDO      Adam   nebo  Adam,Eva (bez mezer)   nebo  vsichni
+DNY      po,st  nebo  1-7,15   nebo  vse, vsedni, vikend
+SLUŽBA   den, noc, obe
+
+obdobi 28 po                       plánuje se 28 dní, první je pondělí
+lekar Adam chirurgie,interna       lékař a jeho atestace (nemusí být)
+potreba DNY SLUŽBA 2               na službě jsou přesně 2 lékaři
+atestace DNY SLUŽBA chirurgie 1    aspoň 1 z nich má atestaci z chirurgie
+zakaz KDO DNY SLUŽBA               v tyto dny nesmí sloužit
+jednadenne KDO                     nejvýš jedna služba denně
+nenasleduje KDO noc den            po noční nesmí být další den denní
+nespolu Eva,Filip DNY              nesmějí být spolu na službě
+jens David Adam,Gabriela           David slouží jen s Adamem nebo Gabrielou
+pocet KDO DNY SLUŽBA 0 8           každý z nich má v těchto dnech 0 až 8 služeb
+pocettydne KDO SLUŽBA 1 7          každý z nich má každý týden 1 až 7 služeb
+vkuse KDO 3 SLUŽBA                 nejvýš 3 dny za sebou
+preferuje KDO DNY SLUŽBA           přání, které se nemusí splnit

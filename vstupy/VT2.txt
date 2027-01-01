@@ -1,0 +1,15 @@
+# VT2 - Individuální dostupnost lékařů
+obdobi 7 po
+lekar Adam
+lekar Barbora
+lekar Cyril
+lekar David
+lekar Eva
+potreba vse obe 1
+zakaz Adam po,st
+zakaz Barbora vikend
+zakaz Cyril vse den
+pocettydne David obe 2 7
+pocettydne Eva obe 0 3
+jednadenne vsichni
+nenasleduje vsichni noc den
